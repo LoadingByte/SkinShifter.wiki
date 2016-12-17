@@ -3,8 +3,9 @@ SkinShifter is a very easy-to-use Minecraft mod that allows players to instantly
 Getting started
 ===============
 
-This documentation for SkinShifter is split into two pages. The first one shines some light on how you can load your custom skin files into the mod, the second one depicts the very simple process of actually selecting the skin and wearing it.
+This documentation for SkinShifter is split into three pages. The first one shows you how to install the mod, the second one shines some light on how you can load your custom skin files into the mod, and the third one depicts the very simple process of actually selecting the skin and wearing it.
 
+* [Installation](Installation)
 * [Outside Minecraft: Skin Files](Skin Files)
 * [Inside Minecraft: Skin Selection](Skin Selection)
 
