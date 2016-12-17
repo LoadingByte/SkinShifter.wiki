@@ -1,0 +1,1 @@
+The installation process of ScriptSpace is very straightforward. First of all, download the JAR file from the [official download page](https://quartercode.com/dl/projects/details?projectId=Unrated%20SkinShifter). Then place the file in your Minecraft `mods/` folder, and you're ready to go!
